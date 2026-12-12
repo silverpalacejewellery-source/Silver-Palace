@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Silver Palace</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <a href="https://wa.me/94742184601?text=Hello%20Silver%20Palace!" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed right-6 bottom-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-black/20 transition hover:scale-110">
+    <svg class="h-7 w-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.531c.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.281.5-.141.172-.297.375-.422.5-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1 2.078 1.313 2.375 1.469.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.719-.172 1.422z"/></svg>
+  </a>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pearl: '#f8f7f4',
+            royal: '#16243b',
+            sapphire: '#1e3a5f',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-pearl text-slate-900 antialiased selection:bg-sapphire selection:text-white">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo.jpg" alt="Silver Palace Logo" class="h-10 w-10 rounded-lg object-cover ring-1 ring-stone-200" />
+        <span class="text-xl font-bold tracking-[0.2em] text-royal uppercase">
+          Silver Palace
+        </span>
+      </a>
+
+      <nav class="hidden gap-8 text-sm font-medium text-slate-600 md:flex">
+        <a href="index.html" class="transition hover:text-royal">Home</a>
+        <a href="collections.html" class="transition hover:text-royal">Collections</a>
+        <a href="about.html" class="transition hover:text-royal">About</a>
+        <a href="contact.html" class="font-semibold text-royal">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="hidden rounded-full bg-royal px-5 py-2.5 text-xs font-semibold tracking-wider text-white uppercase shadow-sm transition hover:bg-sapphire md:inline-block">
+        Order Now
+      </a>
+
+      <button id="menu-btn" aria-label="Toggle Menu" class="rounded-lg border border-stone-200 p-2 text-slate-700 hover:bg-stone-100 md:hidden">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-stone-200 bg-white px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm font-medium text-slate-700">
+        <a href="index.html" class="py-1 hover:text-royal">Home</a>
+        <a href="collections.html" class="py-1 hover:text-royal">Collections</a>
+        <a href="about.html" class="py-1 hover:text-royal">About</a>
+        <a href="contact.html" class="py-1 font-semibold text-royal">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-4xl px-6 py-16">
+    <div class="mb-12 text-center">
+      <span class="mb-3 inline-block rounded-full border border-stone-300 bg-white px-4 py-1 text-xs font-semibold tracking-[0.2em] text-sapphire uppercase shadow-sm">
+        Get in Touch
+      </span>
+      <h1 class="text-4xl font-bold tracking-tight text-royal sm:text-5xl">Contact Us</h1>
+      <p class="mt-3 text-slate-600">Have a custom order in mind? Send us a message below.</p>
+    </div>
+
+    <div class="grid gap-8 md:grid-cols-2">
+      <div class="space-y-4">
+        <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
+          <h4 class="text-xs font-semibold tracking-wider text-sapphire uppercase">Phone / WhatsApp</h4>
+          <a href="https://wa.me/94742184601" target="_blank" rel="noopener noreferrer" class="mt-1 inline-block text-lg font-medium text-royal transition hover:text-sapphire">074 218 4601</a>
+        </div>
+        <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
+          <h4 class="text-xs font-semibold tracking-wider text-sapphire uppercase">Email</h4>
+          <a href="mailto:silverpalacejewellery@gmail.com" class="mt-1 inline-block break-all text-lg font-medium text-royal transition hover:text-sapphire">silverpalacejewellery@gmail.com</a>
+        </div>
+        <div class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
+          <h4 class="text-xs font-semibold tracking-wider text-sapphire uppercase">Location</h4>
+          <a href="https://maps.app.goo.gl/26KLj3JZ7yuEPTnbA" target="_blank" rel="noopener noreferrer" class="mt-1 inline-block text-lg font-medium text-royal underline decoration-stone-300 underline-offset-4 transition hover:text-sapphire">View on Google Maps</a>
+        </div>
+      </div>
+
+      <form id="whatsapp-form" class="space-y-4 rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
+        <div>
+          <label for="wa-name" class="mb-1.5 block text-xs font-medium text-slate-600">Your Name</label>
+          <input id="wa-name" type="text" required placeholder="Kamal Perera" class="w-full rounded-lg border border-stone-200 bg-pearl px-4 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-sapphire focus:outline-none" />
+        </div>
+        <div>
+          <label for="wa-message" class="mb-1.5 block text-xs font-medium text-slate-600">Message</label>
+          <textarea id="wa-message" rows="5" required placeholder="Tell us about the piece you're looking for..." class="w-full rounded-lg border border-stone-200 bg-pearl px-4 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-sapphire focus:outline-none"></textarea>
+        </div>
+        <button type="submit" class="w-full rounded-full bg-royal py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-sapphire">
+          Send Message via WhatsApp
+        </button>
+      </form>
+    </div>
+    <!-- Embedded Google Map -->
+    <div class="mt-10 overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm">
+      <iframe
+        title="Silver Palace Location"
+        src="https://maps.google.com/maps?q=Silver%20Palace%20Sri%20Lanka&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        class="h-72 w-full border-0 sm:h-80"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </main>
+
+  <footer class="border-t border-stone-200 bg-white py-8 text-center text-xs text-slate-500">
+    <div class="mb-3 flex justify-center gap-6 text-sm font-medium text-sapphire">
+      <a href="https://www.facebook.com/share/1JV5VxEGBJ/" target="_blank" rel="noopener noreferrer" class="transition hover:text-royal">Facebook</a>
+      <a href="https://www.instagram.com/silver_palace01?cnvx=M3UybjY3dThkdXlm" target="_blank" rel="noopener noreferrer" class="transition hover:text-royal">Instagram</a>
+    </div>
+    <p>&copy; 2026 Silver Palace. All rights reserved.</p>
+  </footer>
+
+  <a href="https://wa.me/94742184601?text=Hello%20Silver%20Palace!" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed right-6 bottom-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-black/20 transition hover:scale-110">
+    <svg class="h-7 w-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.531c.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.281.5-.141.172-.297.375-.422.5-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1 2.078 1.313 2.375 1.469.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.719-.172 1.422z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    document.getElementById('whatsapp-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('wa-name').value.trim();
+      const message = document.getElementById('wa-message').value.trim();
+      const text = `Hello Silver Palace! My name is ${name}.\n\n${message}`;
+      window.open(`https://wa.me/94742184601?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
